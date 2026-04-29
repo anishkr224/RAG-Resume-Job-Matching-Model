@@ -1,0 +1,8 @@
+pandas
+sentence-transformers
+spacy-transformers
+PyPDF2
+python-docx
+faiss-cpu
+
+# python -m spacy download en_core_web_trf
